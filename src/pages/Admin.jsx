@@ -1,6 +1,5 @@
 import { useState } from "react";
 import API from "../api/api";
-import main from "../styles/main.css";
 function Admin() {
   const [course, setCourse] = useState({
     title: "",
